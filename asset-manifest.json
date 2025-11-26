@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/MJamal26/weather-now.git/static/css/main.55c96f79.css",
+    "main.js": "/MJamal26/weather-now.git/static/js/main.d681bc98.js",
+    "index.html": "/MJamal26/weather-now.git/index.html",
+    "main.55c96f79.css.map": "/MJamal26/weather-now.git/static/css/main.55c96f79.css.map",
+    "main.d681bc98.js.map": "/MJamal26/weather-now.git/static/js/main.d681bc98.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.55c96f79.css",
+    "static/js/main.d681bc98.js"
+  ]
+}
